@@ -1,0 +1,18 @@
+tasks:
+  login:
+    options:
+      outputdir: results/login
+      output: output.xml
+      log: log.html
+      report: report.html
+      loglevel: INFO
+    command: robot tests/login
+
+  all:
+    options:
+      outputdir: results
+      output: output.xml
+      log: log.html
+      report: report.html
+      loglevel: INFO
+    command: robot tests

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.14.4 on win32)" generated="2026-09-17T13:02:27.324546" rpa="false" schemaversion="5">
+<suite id="s1" name="Login" source="C:\MyDot\MydotUI\Mydot\tests\login.robot">
+<kw name="Open MyDot" type="SETUP">
+<msg time="2026-09-17T13:02:27.400058" level="FAIL">No keyword with name 'Open MyDot' found.</msg>
+<status status="FAIL" start="2026-09-17T13:02:27.399906" elapsed="0.000284">No keyword with name 'Open MyDot' found.</status>
+</kw>
+<test id="s1-t1" name="MD-UI-LOGIN-001 - Login With Valid Credentials" line="12">
+<tag>critical</tag>
+<tag>login</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-09-17T13:02:27.400500" elapsed="0.001202">Parent suite setup failed:
+No keyword with name 'Open MyDot' found.</status>
+</test>
+<test id="s1-t2" name="MD-UI-LOGIN-002 - Login With Incorrect Password" line="24">
+<tag>login</tag>
+<tag>negative</tag>
+<status status="FAIL" start="2026-09-17T13:02:27.402997" elapsed="0.001775">Parent suite setup failed:
+No keyword with name 'Open MyDot' found.</status>
+</test>
+<test id="s1-t3" name="MD-UI-LOGIN-003 - Login With Empty Fields" line="38">
+<tag>login</tag>
+<tag>validation</tag>
+<status status="FAIL" start="2026-09-17T13:02:27.410283" elapsed="0.001627">Parent suite setup failed:
+No keyword with name 'Open MyDot' found.</status>
+</test>
+<kw name="Close MyDot" type="TEARDOWN">
+<msg time="2026-09-17T13:02:27.414954" level="FAIL">No keyword with name 'Close MyDot' found.</msg>
+<status status="FAIL" start="2026-09-17T13:02:27.414856" elapsed="0.000207">No keyword with name 'Close MyDot' found.</status>
+</kw>
+<status status="FAIL" start="2026-09-17T13:02:27.328453" elapsed="0.086756">Suite setup failed:
+No keyword with name 'Open MyDot' found.
+
+Also suite teardown failed:
+No keyword with name 'Close MyDot' found.</status>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="3" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">critical</stat>
+<stat pass="0" fail="3" skip="0">login</stat>
+<stat pass="0" fail="1" skip="0">negative</stat>
+<stat pass="0" fail="1" skip="0">smoke</stat>
+<stat pass="0" fail="1" skip="0">validation</stat>
+</tag>
+<suite>
+<stat name="Login" id="s1" pass="0" fail="3" skip="0">Login</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-09-17T13:02:27.393783" level="ERROR">Error in file 'C:\MyDot\MydotUI\Mydot\tests\login.robot' on line 3: Resource file '..\Mydot\resources\common.resource' does not exist.</msg>
+<msg time="2026-09-17T13:02:27.395021" level="ERROR">Error in file 'C:\MyDot\MydotUI\Mydot\tests\login.robot' on line 4: Resource file '..\Mydot\resources\keywords\login_keywords.resource' does not exist.</msg>
+<msg time="2026-09-17T13:02:27.396167" level="ERROR">Error in file 'C:\MyDot\MydotUI\Mydot\tests\login.robot' on line 5: Variable file '..\Mydot\variables\environment.py' does not exist.</msg>
+</errors>
+</robot>

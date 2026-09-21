@@ -1,0 +1,71 @@
+pipeline {
+
+    agent any
+
+    options {
+
+        disableConcurrentBuilds()
+
+        buildDiscarder(
+            logRotator(
+                numToKeepStr: '20',
+                artifactNumToKeepStr: '10'
+            )
+        )
+
+        timestamps()
+    }
+
+    stages {
+
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+
+        stage('Environment Check') {
+            steps {
+                sh '''
+                    echo "=============================="
+                    echo " Robot Framework Environment"
+                    echo "=============================="
+
+                    python3 --version
+                    robot --version
+                    rfbrowser --version || true
+                '''
+            }
+        }
+
+        stage('Run Login Tests') {
+            steps {
+
+                sh '''
+                    mkdir -p results/login
+
+                    robot \
+                      --outputdir results/login \
+                      --loglevel INFO \
+                      tests/login
+                '''
+            }
+        }
+    }
+
+    post {
+
+        always {
+
+            archiveArtifacts(
+                artifacts: 'results/**/*',
+                allowEmptyArchive: true
+            )
+
+            junit(
+                testResults: 'results/login/output.xml',
+                allowEmptyResults: true
+            )
+        }
+    }
+}
