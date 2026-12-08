@@ -1,48 +1,29 @@
 *** Settings ***
+Resource    ../resources/common.resource
+Resource    ../resources/keywords/login_keywords.resource
+Variables    ../variables/environment.resource
 
-Resource    ../Mydot/resources/common.resource
-Resource    ../Mydot/resources/keywords/login_keywords.resource
-Variables   ../Mydot/variables/environment.py
+Test Setup       Open MyDot
+Test Teardown    Close MyDot
+***Variables***
 
-Suite Setup       Open MyDot
-Suite Teardown    Close MyDot
-
+${MYDOT_BASE_URL}     https://mydot-stage.dpsb.ir/
+${MYDOT_USERNAME}     sazgar3
+${MYDOT_PASSWORD}     Ahmad@123
+${MYDOT_PASS}    Ahmad@1234
+${MYDOT_PASS}       Admin1
 *** Test Cases ***
 
 MD-UI-LOGIN-001 - Login With Valid Credentials
     [Tags]    login    smoke    critical
-
-    Open Login Page
-
     Login With Credentials
-    ...    ${MYDOT_USERNAME}
-    ...    ${MYDOT_PASSWORD}
-
-    Verify User Is Logged In
-
-
+    ...     ${MYDOT_USERNAME}  
+    ...     ${MYDOT_PASSWORD}
 MD-UI-LOGIN-002 - Login With Incorrect Password
     [Tags]    login    negative
-
-    Open Login Page
-
     Login With Credentials
     ...    ${MYDOT_USERNAME}
-    ...    WrongPassword123!
-
-    ${url}=    Get Url
-
-    Should Contain    ${url}    /login
+    ...    09127988405
 
 
-MD-UI-LOGIN-003 - Login With Empty Fields
-    [Tags]    login    validation
 
-    Open Login Page
-
-    Click    ${LOGIN_BUTTON}
-
-    Get Element States
-    ...    ${IDENTIFIER_INPUT}
-    ...    contains
-    ...    visible

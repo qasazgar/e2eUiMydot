@@ -1,38 +1,144 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.3.2 (Python 3.14.4 on win32)" generated="2026-09-17T13:02:27.324546" rpa="false" schemaversion="5">
-<suite id="s1" name="Login" source="C:\MyDot\MydotUI\Mydot\tests\login.robot">
-<kw name="Open MyDot" type="SETUP">
-<msg time="2026-09-17T13:02:27.400058" level="FAIL">No keyword with name 'Open MyDot' found.</msg>
-<status status="FAIL" start="2026-09-17T13:02:27.399906" elapsed="0.000284">No keyword with name 'Open MyDot' found.</status>
+<robot generator="Robot 7.3.2 (Python 3.12.7 on win32)" generated="2026-09-21T15:05:05.301451" rpa="false" schemaversion="5">
+<suite id="s1" name="Login" source="C:\e2e1\e2eUiMydot\Mydot\tests\login.robot">
+<kw name="Open MyDot" owner="common" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-09-21T15:05:05.624991" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\e2e1\\e2eUiMydot\\Mydot\\browser\\traces\\temp\\3a09bbc9-60a8-4340-983f-cef4f57f8d8e"}</msg>
+<msg time="2026-09-21T15:05:05.872526" level="FAIL">
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper</msg>
+<arg>chromium</arg>
+<arg>headless=${FALSE}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="FAIL" start="2026-09-21T15:05:05.624991" elapsed="0.257491">
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper</status>
 </kw>
-<test id="s1-t1" name="MD-UI-LOGIN-001 - Login With Valid Credentials" line="12">
+<kw name="New Context" owner="Browser">
+<arg>viewport={'width': 1920, 'height': 1080}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="NOT RUN" start="2026-09-21T15:05:05.882482" elapsed="0.000000"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<arg>${MYDOT_BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="NOT RUN" start="2026-09-21T15:05:05.882482" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-09-21T15:05:05.624991" elapsed="0.257491">
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper</status>
+</kw>
+<test id="s1-t1" name="MD-UI-LOGIN-001 - Login With Valid Credentials" line="11">
 <tag>critical</tag>
 <tag>login</tag>
 <tag>smoke</tag>
-<status status="FAIL" start="2026-09-17T13:02:27.400500" elapsed="0.001202">Parent suite setup failed:
-No keyword with name 'Open MyDot' found.</status>
+<status status="FAIL" start="2026-09-21T15:05:05.882482" elapsed="0.000000">Parent suite setup failed:
+
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper</status>
 </test>
-<test id="s1-t2" name="MD-UI-LOGIN-002 - Login With Incorrect Password" line="24">
+<test id="s1-t2" name="MD-UI-LOGIN-002 - Login With Incorrect Password" line="23">
 <tag>login</tag>
 <tag>negative</tag>
-<status status="FAIL" start="2026-09-17T13:02:27.402997" elapsed="0.001775">Parent suite setup failed:
-No keyword with name 'Open MyDot' found.</status>
+<status status="FAIL" start="2026-09-21T15:05:06.018229" elapsed="0.000000">Parent suite setup failed:
+
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper</status>
 </test>
-<test id="s1-t3" name="MD-UI-LOGIN-003 - Login With Empty Fields" line="38">
+<test id="s1-t3" name="MD-UI-LOGIN-003 - Login With Empty Fields" line="37">
 <tag>login</tag>
 <tag>validation</tag>
-<status status="FAIL" start="2026-09-17T13:02:27.410283" elapsed="0.001627">Parent suite setup failed:
-No keyword with name 'Open MyDot' found.</status>
+<status status="FAIL" start="2026-09-21T15:05:06.165742" elapsed="0.000000">Parent suite setup failed:
+
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper</status>
 </test>
-<kw name="Close MyDot" type="TEARDOWN">
-<msg time="2026-09-17T13:02:27.414954" level="FAIL">No keyword with name 'Close MyDot' found.</msg>
-<status status="FAIL" start="2026-09-17T13:02:27.414856" elapsed="0.000207">No keyword with name 'Close MyDot' found.</status>
+<kw name="Close MyDot" owner="common" type="TEARDOWN">
+<kw name="Close Browser" owner="Browser">
+<msg time="2026-09-21T15:05:06.450511" level="FAIL">
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="FAIL" start="2026-09-21T15:05:06.296378" elapsed="0.154133">
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper</status>
 </kw>
-<status status="FAIL" start="2026-09-17T13:02:27.328453" elapsed="0.086756">Suite setup failed:
-No keyword with name 'Open MyDot' found.
+<status status="FAIL" start="2026-09-21T15:05:06.295379" elapsed="0.155132">
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper</status>
+</kw>
+<status status="FAIL" start="2026-09-21T15:05:05.301451" elapsed="1.149060">Suite setup failed:
+
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper
 
 Also suite teardown failed:
-No keyword with name 'Close MyDot' found.</status>
+
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper</status>
 </suite>
 <statistics>
 <total>
@@ -50,8 +156,37 @@ No keyword with name 'Close MyDot' found.</status>
 </suite>
 </statistics>
 <errors>
-<msg time="2026-09-17T13:02:27.393783" level="ERROR">Error in file 'C:\MyDot\MydotUI\Mydot\tests\login.robot' on line 3: Resource file '..\Mydot\resources\common.resource' does not exist.</msg>
-<msg time="2026-09-17T13:02:27.395021" level="ERROR">Error in file 'C:\MyDot\MydotUI\Mydot\tests\login.robot' on line 4: Resource file '..\Mydot\resources\keywords\login_keywords.resource' does not exist.</msg>
-<msg time="2026-09-17T13:02:27.396167" level="ERROR">Error in file 'C:\MyDot\MydotUI\Mydot\tests\login.robot' on line 5: Variable file '..\Mydot\variables\environment.py' does not exist.</msg>
+<msg time="2026-09-21T15:05:06.018229" level="ERROR">Calling method '_end_test' of listener 'Browser' failed: 
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper</msg>
+<msg time="2026-09-21T15:05:06.165742" level="ERROR">Calling method '_end_test' of listener 'Browser' failed: 
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper</msg>
+<msg time="2026-09-21T15:05:06.295379" level="ERROR">Calling method '_end_test' of listener 'Browser' failed: 
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper</msg>
+<msg time="2026-09-21T15:05:06.602649" level="ERROR">Calling method '_end_suite' of listener 'Browser' failed: 
+#############################################################
+#                                                           #
+#  RF-Browser dependencies not found in installation path!  #
+#           Run `rfbrowser init` to install.                #
+#                                                           #
+#############################################################
+Installation path: C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\Browser\wrapper</msg>
 </errors>
 </robot>
