@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.7 on win32)" generated="2026-12-09T11:31:27.180081" rpa="false" schemaversion="5">
+<suite id="s1" name="Login" source="C:\e2e1\e2eUiMydot\Mydot\tests\login.robot">
+<test id="s1-t1" name="MD-UI-LOGIN-001 - Login With Valid Credentials" line="17">
+<kw name="Open MyDot" owner="common" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-12-09T11:31:27.458508" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\e2e1\\e2eUiMydot\\Mydot\\results\\browser\\traces\\temp\\9c8b80e2-c21e-4c9f-9a39-1eefd0a9e3cd"}</msg>
+<msg time="2026-12-09T11:31:27.462769" level="INFO">Starting Browser process C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\BrowserBatteries\bin\wrapper\index.js using at 127.0.0.1:60265</msg>
+<msg time="2026-12-09T11:31:29.515609" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\e2e1\\e2eUiMydot\\Mydot\\results\\browser\\traces\\temp\\9c8b80e2-c21e-4c9f-9a39-1eefd0a9e3cd"}</msg>
+<arg>chromium</arg>
+<arg>headless=${FALSE}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-12-09T11:31:27.457505" elapsed="2.058104"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-12-09T11:31:29.527609" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}</msg>
+<msg time="2026-12-09T11:31:29.544314" level="INFO">Successfully created context. </msg>
+<msg time="2026-12-09T11:31:29.544314" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1920, 'height': 1080}}</msg>
+<arg>viewport={'width': 1920, 'height': 1080}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-12-09T11:31:29.524607" elapsed="0.019707"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-12-09T11:31:30.209458" level="INFO">Successfully initialized new page object and opened url: https://mydot-stage.dpsb.ir/</msg>
+<arg>${MYDOT_BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-12-09T11:31:29.544314" elapsed="0.665144"/>
+</kw>
+<status status="PASS" start="2026-12-09T11:31:27.457142" elapsed="2.752316"/>
+</kw>
+<kw name="Login With Credentials" owner="login_keywords">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-12-09T11:31:31.598509" level="INFO">Waited for Element with selector css=input[name="identifier"] at state visible</msg>
+<arg>${IDENTIFIER_INPUT}</arg>
+<arg>visible</arg>
+<arg>timeout=10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="PASS" start="2026-12-09T11:31:30.212457" elapsed="1.386052"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-12-09T11:31:31.599508" level="INFO">Fills the text 'sazgar3' in the given field.</msg>
+<arg>${IDENTIFIER_INPUT}</arg>
+<arg>${username}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-12-09T11:31:31.598509" elapsed="0.015135"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2026-12-09T11:31:31.614231" level="INFO">Fills the text 'Ahmad@123' in the given field.</msg>
+<msg time="2026-12-09T11:31:41.760561" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-1.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-1.png" style="max-width:800px;max-height:800px;"/&gt;&lt;/a&gt;</msg>
+<msg time="2026-12-09T11:31:41.761654" level="INFO">See also file:///C:/e2e1/e2eUiMydot/Mydot/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-12-09T11:31:41.764653" level="FAIL">TimeoutError: locator.fill: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('input[placeholder="رمز عبور"]')
+</msg>
+<arg>${PASSWORD_INPUT}</arg>
+<arg>${password}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="FAIL" start="2026-12-09T11:31:31.613644" elapsed="10.165476">TimeoutError: locator.fill: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('input[placeholder="رمز عبور"]')
+</status>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<arg>${LOGIN_BUTTON}</arg>
+<arg>visible</arg>
+<arg>timeout=10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="NOT RUN" start="2026-12-09T11:31:41.780119" elapsed="0.001001"/>
+</kw>
+<kw name="Click" owner="Browser">
+<arg>${LOGIN_BUTTON}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-12-09T11:31:41.781120" elapsed="0.000000"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-12-09T11:31:41.781120" elapsed="0.000000"/>
+</kw>
+<arg>${MYDOT_USERNAME}</arg>
+<arg>${MYDOT_PASSWORD}</arg>
+<status status="FAIL" start="2026-12-09T11:31:30.210458" elapsed="11.571660">TimeoutError: locator.fill: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('input[placeholder="رمز عبور"]')
+</status>
+</kw>
+<kw name="Close MyDot" owner="common" type="TEARDOWN">
+<kw name="Close Browser" owner="Browser">
+<msg time="2026-12-09T11:31:42.087067" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-09T11:31:41.783120" elapsed="0.303947"/>
+</kw>
+<status status="PASS" start="2026-12-09T11:31:41.783120" elapsed="0.303947"/>
+</kw>
+<tag>critical</tag>
+<tag>login</tag>
+<tag>smoke</tag>
+<status status="FAIL" start="2026-12-09T11:31:27.456132" elapsed="14.630935">TimeoutError: locator.fill: Timeout 10000ms exceeded.
+Call log:
+  - waiting for locator('input[placeholder="رمز عبور"]')
+</status>
+</test>
+<test id="s1-t2" name="MD-UI-LOGIN-002 - Login With Incorrect Password" line="22">
+<kw name="Open MyDot" owner="common" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-12-09T11:31:42.097343" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\e2e1\\e2eUiMydot\\Mydot\\results\\browser\\traces\\temp\\bbd8e6fb-6888-488b-b682-5794a1a05c3d"}</msg>
+<msg time="2026-12-09T11:31:42.514398" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\e2e1\\e2eUiMydot\\Mydot\\results\\browser\\traces\\temp\\bbd8e6fb-6888-488b-b682-5794a1a05c3d"}</msg>
+<arg>chromium</arg>
+<arg>headless=${FALSE}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-12-09T11:31:42.097343" elapsed="0.417055"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-12-09T11:31:42.514398" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  }
+}</msg>
+<msg time="2026-12-09T11:31:42.536044" level="INFO">Successfully created context. </msg>
+<msg time="2026-12-09T11:31:42.536044" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1920, 'height': 1080}}</msg>
+<arg>viewport={'width': 1920, 'height': 1080}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-12-09T11:31:42.514398" elapsed="0.021646"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-12-09T11:31:43.281760" level="INFO">Successfully initialized new page object and opened url: https://mydot-stage.dpsb.ir/</msg>
+<arg>${MYDOT_BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-12-09T11:31:42.536044" elapsed="0.745716"/>
+</kw>
+<status status="PASS" start="2026-12-09T11:31:42.097343" elapsed="1.184417"/>
+</kw>
+<kw name="Login With Credentials" owner="login_keywords">
+<kw name="Wait For Elements State" owner="Browser">
+<msg time="2026-12-09T11:31:53.274909" level="INFO">Keyword 'Take Screenshot  fail-screenshot-{index}' could not be run on failure:
+Error: Tried to take screenshot, but no page was open.</msg>
+<msg time="2026-12-09T11:31:53.274909" level="INFO">See also file:///C:/e2e1/e2eUiMydot/Mydot/results/playwright-log.txt for additional details.</msg>
+<msg time="2026-12-09T11:31:53.274909" level="FAIL">Error: Could not find active page</msg>
+<arg>${IDENTIFIER_INPUT}</arg>
+<arg>visible</arg>
+<arg>timeout=10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="FAIL" start="2026-12-09T11:31:43.282762" elapsed="9.993625">Error: Could not find active page</status>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<arg>${IDENTIFIER_INPUT}</arg>
+<arg>${username}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-12-09T11:31:53.276387" elapsed="0.000000"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<arg>${PASSWORD_INPUT}</arg>
+<arg>${password}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-12-09T11:31:53.276387" elapsed="0.000000"/>
+</kw>
+<kw name="Wait For Elements State" owner="Browser">
+<arg>${LOGIN_BUTTON}</arg>
+<arg>visible</arg>
+<arg>timeout=10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
+<status status="NOT RUN" start="2026-12-09T11:31:53.276387" elapsed="0.000000"/>
+</kw>
+<kw name="Click" owner="Browser">
+<arg>${LOGIN_BUTTON}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="NOT RUN" start="2026-12-09T11:31:53.276387" elapsed="0.000000"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>2</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-12-09T11:31:53.277391" elapsed="0.000000"/>
+</kw>
+<arg>${MYDOT_USERNAME}</arg>
+<arg>09127988405</arg>
+<status status="FAIL" start="2026-12-09T11:31:43.282762" elapsed="9.994629">Error: Could not find active page</status>
+</kw>
+<kw name="Close MyDot" owner="common" type="TEARDOWN">
+<kw name="Close Browser" owner="Browser">
+<msg time="2026-12-09T11:31:53.431052" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-12-09T11:31:53.277391" elapsed="0.153661"/>
+</kw>
+<status status="PASS" start="2026-12-09T11:31:53.277391" elapsed="0.153661"/>
+</kw>
+<tag>login</tag>
+<tag>negative</tag>
+<status status="FAIL" start="2026-12-09T11:31:42.093067" elapsed="11.337985">Error: Could not find active page</status>
+</test>
+<status status="FAIL" start="2026-12-09T11:31:27.180081" elapsed="26.254972"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">critical</stat>
+<stat pass="0" fail="2" skip="0">login</stat>
+<stat pass="0" fail="1" skip="0">negative</stat>
+<stat pass="0" fail="1" skip="0">smoke</stat>
+</tag>
+<suite>
+<stat name="Login" id="s1" pass="0" fail="2" skip="0">Login</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-12-09T11:31:27.448330" level="ERROR">Error in file 'C:\e2e1\e2eUiMydot\Mydot\resources\common.resource' on line 3: Processing variable file '../variables/environment.resource' failed: Importing variable file '../variables/environment.resource' failed: ModuleNotFoundError: No module named '.'
+Traceback (most recent call last):
+  None
+PYTHONPATH:
+  C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Scripts\robot.exe
+  C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python312.zip
+  C:\Users\Administrator\AppData\Local\Programs\Python\Python312\DLLs
+  C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib
+  C:\Users\Administrator\AppData\Local\Programs\Python\Python312
+  C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages
+  C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\win32
+  C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\win32\lib
+  C:\Users\Administrator\AppData\Local\Programs\Python\Python312\Lib\site-packages\pythonwin</msg>
+</errors>
+</robot>
